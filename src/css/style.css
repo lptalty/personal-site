@@ -30,114 +30,50 @@ body {
 }
 
 main {
-  max-width: 800px;
+  max-width: calc(640px + 4rem);
   margin: 0 auto;
-  padding: 5rem 2rem;
+  padding: 4rem 2rem 6rem;
 }
 
-/* ========== HOME PAGE ========== */
+/* ========== SITE HEADER (every page) ========== */
 
-.home-header {
-  margin-bottom: 2.5rem;
-}
-
-.home-title-row {
+.site-header {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  margin-bottom: 0.5rem;
+  gap: 1.5rem;
+  margin-bottom: 3.5rem;
 }
 
-.home-header h1 {
+.site-name {
   font-family: var(--font-serif);
-  font-size: 2rem;
+  font-size: 1.75rem;
   font-weight: 400;
-  margin-bottom: 0;
   letter-spacing: 0.02em;
+  color: var(--color-text);
+  text-decoration: none;
 }
 
-.home-tabs {
+.site-nav {
   display: flex;
   gap: 1.5rem;
 }
 
-.home-tab {
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  color: var(--color-text-muted);
-  opacity: 0.5;
-  background: none;
-  border: none;
-  padding: 0;
-  cursor: pointer;
-  text-decoration: none;
-  transition: opacity 0.2s ease;
-}
-
-.home-tab:hover {
-  opacity: 0.8;
-}
-
-.home-tab:visited {
-  color: var(--color-text-muted);
-}
-
-.home-tab--spaced {
-  margin-left: 1rem;
-}
-
-.home-header .tagline {
-  font-family: var(--font-mono);
+.site-nav a {
   font-size: 0.85rem;
-  max-width: 100%;
-  line-height: 1.5;
   color: var(--color-text-muted);
-  opacity: 0.6;
+  text-decoration: none;
+  transition: color 0.2s ease;
 }
 
-.home-header .tagline span {
-  color: var(--color-text-muted);
-  opacity: 0.6;
-  transition: opacity 0.2s ease, color 0.2s ease;
-}
-
-.home-header .tagline span:hover {
-  opacity: 1;
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
   color: var(--color-text);
 }
 
-/* Side-by-side grid for Find me + Currently */
-.info-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 2.5rem;
-  margin-bottom: 3rem;
-}
+/* ========== SHARED ========== */
 
-.info-grid .links-section,
-.info-grid .currently-section {
-  margin-bottom: 0;
-}
-
-/* Social links spread evenly */
-.social-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 1rem;
-}
-
-/* Links Section (footer-like placement) */
-.links-section {
-  margin-top: 4rem;
-  margin-bottom: 0;
-  max-width: 40ch;
-}
-
-.links-section h2,
-.latest-section h2,
-.currently-section h2,
-.essays-section h2 {
+.section-label {
   font-family: var(--font-mono);
   font-size: 0.7rem;
   font-weight: 500;
@@ -148,37 +84,110 @@ main {
   margin-bottom: 1rem;
 }
 
-/* The Link Container */
-.social-links a {
-  color: var(--color-text-muted);
+.page-header {
+  margin-bottom: 1.5rem;
+}
+
+.page-header h1 {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+
+/* Chronological post list: "2026 · 05  Title" */
+.post-list {
+  list-style: none;
+}
+
+.post-list li {
+  padding: 0.3rem 0;
+}
+
+.post-list a {
+  display: flex;
+  align-items: baseline;
+  gap: 1.25rem;
+  color: var(--color-text);
   text-decoration: none;
+}
+
+.post-date {
+  flex-shrink: 0;
   font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-text-muted);
+}
+
+.post-title {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.post-list a:hover .post-title {
+  text-decoration-color: var(--color-text-muted);
+}
+
+/* ========== HOME PAGE ========== */
+
+.home-section {
+  margin-bottom: 3rem;
+}
+
+.latest-title {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--color-text);
+  text-decoration: none;
+}
+
+.latest-meta,
+.essay-meta {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin: 0.25rem 0 0.75rem;
+}
+
+.latest-excerpt {
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  color: var(--color-text-muted);
+}
+
+.keep-reading {
+  color: var(--color-text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.topic-list,
+.essay-topics {
   font-size: 0.85rem;
-  letter-spacing: 0.05em;
+  color: var(--color-text-muted);
+}
+
+.topic-list a,
+.essay-topics a {
+  color: var(--color-text-muted);
+  text-decoration: underline;
+  text-decoration-color: rgba(136, 136, 136, 0.4);
+  text-underline-offset: 3px;
   transition: color 0.2s ease;
-  display: inline-flex;
-  align-items: center;
 }
 
-/* Arrow indicator */
-.social-links a::after {
-  content: " \2197";
-  font-size: 0.8em;
-  margin-left: 2px;
-  opacity: 0.3;
-  display: inline-block;
-  transition: all 0.2s ease;
-}
-
-/* Hover Interaction */
-.social-links a:hover {
+.topic-list a:hover,
+.essay-topics a:hover,
+.latest-title:hover,
+.keep-reading:hover {
   color: var(--color-accent);
 }
 
-.social-links a:hover::after {
-  opacity: 1;
-  transform: translate(1px, -1px);
-}
+/* ========== CONTACT PAGE ========== */
 
 .contact-intro {
   font-family: var(--font-mono);
@@ -220,194 +229,10 @@ main {
   opacity: 1;
 }
 
-/* Latest Section */
-
-.latest-section {
-  margin-bottom: 2.5rem;
-}
-
-.latest-item {
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  display: flex;
-  margin-left: 0.5rem;
-}
-
-.latest-label {
-  color: var(--color-text-muted);
-  min-width: 5.5rem;
-  flex-shrink: 0;
-}
-
-.latest-item a {
-  color: var(--color-text);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.latest-item a:hover {
-  color: var(--color-accent);
-}
-
-/* Currently Section */
-.currently-section {
-  margin-bottom: 2.5rem;
-}
-
-.currently-list {
-  list-style: none;
-}
-
-.currently-list li {
-  padding: 0.4rem 0;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  display: flex;
-  margin-left: 0.5rem;
-}
-
-.currently-label {
-  color: var(--color-text-muted);
-  min-width: 5.5rem;
-  flex-shrink: 0;
-}
-
-.currently-label::after {
-  content: "";
-}
-
-.currently-value {
-  color: var(--color-text-muted);
-  opacity: 0.6;
-  transition: opacity 0.2s ease, color 0.2s ease;
-}
-
-.currently-value:hover {
-  opacity: 1;
-  color: var(--color-text);
-}
-
-.currently-value a {
-  color: var(--color-text-muted);
-  text-decoration: none;
-  transition: opacity 0.2s ease, color 0.2s ease;
-}
-
-/* Override parent opacity for link hover */
-.currently-list li:has(a:hover) .currently-value {
-  opacity: 1;
-}
-
-.currently-value a:hover {
-  color: var(--color-text);
-}
-
-/* Archive/Essays Section */
-.essays-section {
-  margin-bottom: 2.5rem;
-}
-
-/* Category List (homepage) */
-.category-list {
-  list-style: none;
-}
-
-.category-list li {
-  padding: 0.4rem 0;
-  font-family: var(--font-mono);
-  font-size: 0.85rem;
-  margin-left: 0.5rem;
-}
-
-.category-list a {
-  color: var(--color-text-muted);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.category-list a .slash {
-  opacity: 0.3;
-  transition: opacity 0.2s ease;
-}
-
-.category-list a:hover .slash {
-  opacity: 1;
-}
-
-.category-list a:hover {
-  color: var(--color-accent);
-}
-
-/* Category Page Header */
-.category-header {
-  margin-bottom: 1.5rem;
-}
-
-.category-header h1 {
-  font-family: var(--font-serif);
-  font-size: 1.8rem;
-  font-weight: 400;
-  letter-spacing: 0.01em;
-}
-
-/* Essays List (inside category pages) */
-.essays-list {
-  list-style: none;
-  display: flex;
-  flex-direction: column;
-  gap: 1.25rem;
-}
-
-.essays-list a {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  color: var(--color-text);
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.essays-list a:hover {
-  color: var(--color-accent);
-}
-
-.essays-list .essay-title {
-  font-family: var(--font-serif);
-  font-size: 1.05rem;
-}
-
-.essays-list .essay-date {
-  color: var(--color-text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.75rem;
-  flex-shrink: 0;
-  margin-left: 1.5rem;
-}
-
 /* ========== ESSAY PAGE ========== */
-
-.essay {
-  max-width: 640px;
-  margin: 0 auto;
-  padding: 5rem 2rem;
-}
 
 .essay-header {
   margin-bottom: 3rem;
-}
-
-.back-link {
-  display: inline-block;
-  color: var(--color-text-muted);
-  text-decoration: none;
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
-  margin-bottom: 2.5rem;
-  transition: color 0.2s ease;
-}
-
-.back-link:hover {
-  color: var(--color-accent);
 }
 
 .essay-header h1 {
@@ -415,14 +240,12 @@ main {
   font-size: 2rem;
   font-weight: 400;
   line-height: 1.35;
-  margin-bottom: 0.75rem;
+  margin-bottom: 0.5rem;
   letter-spacing: 0.01em;
 }
 
-.essay-header time {
-  color: var(--color-text-muted);
-  font-family: var(--font-mono);
-  font-size: 0.8rem;
+.essay-meta {
+  margin-bottom: 0.25rem;
 }
 
 .essay-content {
@@ -440,6 +263,13 @@ main {
   font-size: 1.2rem;
   font-weight: 500;
   margin: 2.5rem 0 1rem;
+}
+
+.essay-content h3 {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 500;
+  margin: 2rem 0 0.75rem;
 }
 
 .essay-content a {
@@ -472,6 +302,41 @@ main {
   margin-bottom: 0.5rem;
 }
 
+/* Section breaks: --- renders as a quiet row of dots */
+.essay-content hr {
+  border: 0;
+  height: auto;
+  margin: 2.5rem 0;
+  text-align: center;
+  overflow: visible;
+}
+
+.essay-content hr::before {
+  content: "•••";
+  letter-spacing: 1em;
+  margin-left: 1em;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  opacity: 0.6;
+}
+
+/* Images and captions: ![](...) followed by *caption* */
+.essay-content img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 4px;
+}
+
+.essay-content img + em {
+  display: block;
+  text-align: center;
+  font-style: normal;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  color: var(--color-text-muted);
+  padding: 0.75rem 1rem 0;
+}
+
 .essay-footer {
   margin-top: 4rem;
   padding-top: 2rem;
@@ -487,6 +352,12 @@ main {
 
 .next-link:hover {
   color: var(--color-accent);
+}
+
+.related {
+  margin-top: 4rem;
+  padding-top: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
 }
 
 /* ========== INSPIRATIONS PAGE ========== */
@@ -586,26 +457,27 @@ main {
   html {
     font-size: 16px;
   }
-  
+
   main {
-    padding: 3rem 1.25rem;
+    padding: 2.5rem 1.25rem 4rem;
   }
-  
-  .home-header h1 {
-    font-size: 1.75rem;
+
+  .site-header {
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 2.5rem;
   }
-  
+
+  .site-name {
+    font-size: 1.5rem;
+  }
+
   .essay-header h1 {
     font-size: 1.6rem;
   }
-  
-  .essays-list a {
-    flex-direction: column;
-    gap: 0.25rem;
-  }
-  
-  .essays-list .essay-date {
-    margin-left: 0;
+
+  .post-list a {
+    gap: 0.9rem;
   }
 }
 

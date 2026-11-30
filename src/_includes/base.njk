@@ -3,14 +3,21 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ title }} | L.P. Talty</title>
+  <title>{% if page.url == "/" %}L.P. Talty{% else %}{{ title }} | L.P. Talty{% endif %}</title>
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
   <link rel="stylesheet" href="/css/style.css">
 </head>
 <body>
   <main>
+    <header class="site-header">
+      <a href="/" class="site-name">Liam Talty</a>
+      <nav class="site-nav">
+        <a href="/influences/"{% if page.url == "/influences/" %} aria-current="page"{% endif %}>influences</a>
+        <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>about</a>
+        <a href="/find-me/"{% if page.url == "/find-me/" %} aria-current="page"{% endif %}>contact</a>
+      </nav>
+    </header>
     {{ content | safe }}
   </main>
 </body>
 </html>
-

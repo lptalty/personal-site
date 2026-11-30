@@ -1,23 +1,10 @@
 ---
 layout: base.njk
 title: Stories
-tags: []
+eleventyExcludeFromCollections: true
 ---
-
-<header class="category-header">
-  <a href="/" class="back-link">← Back</a>
+<header class="page-header">
   <h1>Stories</h1>
 </header>
-
-<ul class="essays-list">
-  {%- for essay in collections.essays | reverse -%}
-  {%- if "/stories/" in essay.url and essay.url !== "/essays/stories/" -%}
-  <li>
-    <a href="{{ essay.url }}">
-      <span class="essay-title">{{ essay.data.title }}</span>
-      <span class="essay-date">{{ essay.date | dateFormat("short") }}</span>
-    </a>
-  </li>
-  {%- endif -%}
-  {%- endfor -%}
-</ul>
+{%- set posts = collections.essays | withTopic("stories") | reverse %}
+{% include "post-list.njk" %}

@@ -2,39 +2,29 @@
 layout: base.njk
 title: Home
 ---
+{%- set allPosts = collections.essays | reverse -%}
+{%- set latest = allPosts[0] -%}
 
-<header class="home-header">
-  <div class="home-title-row">
-    <h1>Liam Talty</h1>
-    <div class="home-tabs">
-      <a href="/influences/" class="home-tab">influences</a>
-      <a href="/about/" class="home-tab">about</a>
-      <a href="/find-me/" class="home-tab">contact</a>
-    </div>
-  </div>
-  <p class="tagline">Welcome! I'm currently working as a software engineer at a startup. I graduated from Columbia College with a degree in Psychology.</p>
-</header>
+{% if latest %}
+<section class="home-section latest">
+  <h2 class="section-label">Latest</h2>
+  <a href="{{ latest.url }}" class="latest-title">{{ latest.data.title }}</a>
+  <p class="latest-meta">
+    <time datetime="{{ latest.date | dateFormat('iso') }}">{{ latest.date | dateFormat("long") }}</time> · {{ latest.templateContent | readingTime }} minute read
+  </p>
+  <p class="latest-excerpt">{{ latest.templateContent | excerpt }} <a href="{{ latest.url }}" class="keep-reading">Keep reading →</a></p>
+</section>
+{% endif %}
 
-
-<section class="currently-section">
-  <h2>Currently</h2>
-  <ul class="currently-list">
-    <li><span class="currently-label">Building</span> <span class="currently-value"><a href="https://hsichess.com">hsichess</a></span></li>
-    <li><span class="currently-label">Writing</span> <span class="currently-value">Nora</span></li>
-    <li><span class="currently-label">Located</span> <span class="currently-value">New York City</span></li>
-    <li><span class="currently-label">Reading</span> <span class="currently-value">The Trial by Franz Kafka</span></li>
-    <li><span class="currently-label">Thinking</span> <span class="currently-value">"Let us first of all and before all be kind, then honest, and then&mdash;let us never forget one another" &mdash;Dostoevsky</span></li>
-  </ul>
+<section class="home-section">
+  <h2 class="section-label">Topics</h2>
+  <p class="topic-list">
+    {%- for t in collections.topics %}<a href="/topics/{{ t | slugify }}/">{{ t }}</a>{% if not loop.last %}, {% endif %}{% endfor -%}
+  </p>
 </section>
 
-<section class="essays-section">
-  <h2>Writing</h2>
-  <ul class="category-list">
-    <li><a href="/essays/stories/">Stories <span class="slash">/</span></a></li>
-    <li><a href="/essays/memories/">Memories <span class="slash">/</span></a></li>
-    <li><a href="/essays/ideas/">Ideas <span class="slash">/</span></a></li>
-    <li><a href="/essays/book-reviews/">Book Reviews <span class="slash">/</span></a></li>
-  </ul>
+<section class="home-section">
+  <h2 class="section-label">Writing</h2>
+  {%- set posts = allPosts %}
+  {% include "post-list.njk" %}
 </section>
-
-

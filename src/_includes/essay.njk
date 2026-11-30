@@ -1,29 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ title }} | L.P. Talty</title>
-  <link rel="stylesheet" href="/css/style.css">
-</head>
-<body>
-  <article class="essay">
-    <header class="essay-header">
-      <a href="{{ categoryUrl or '/' }}" class="back-link">← Back</a>
-      <h1>{{ title }}</h1>
-      {% if date %}
-      <time datetime="{{ date | dateFormat('iso') }}">{{ date | dateFormat("long") }}</time>
-      {% endif %}
-    </header>
-    <div class="essay-content">
-      {{ content | safe }}
-    </div>
-    {% if nextEssay %}
-    <footer class="essay-footer">
-      <a href="{{ nextEssay }}" class="next-link">Continue reading →</a>
-    </footer>
-    {% endif %}
-  </article>
-</body>
-</html>
-
+---
+layout: base.njk
+---
+{%- set postTopics = tags | topics -%}
+<article class="essay">
+  <header class="essay-header">
+    <h1>{{ title }}</h1>
+    <p class="essay-meta">
+      {%- if date %}<time datetime="{{ date | dateFormat('iso') }}">{{ date | dateFormat("long") }}</time> · {% endif -%}
+      {{ content | readingTime }} minute read
+    </p>
+    {%- if postTopics.length %}
+    <p class="essay-topics">
+      {%- for t in postTopics %}<a href="/topics/{{ t | slugify }}/">{{ t }}</a>{% if not loop.last %}, {% endif %}{% endfor -%}
+    </p>
+    {%- endif %}
+  </header>
+  <div class="essay-content">
+    {{ content | safe }}
+  </div>
+  {% if nextEssay %}
+  <footer class="essay-footer">
+    <a href="{{ nextEssay }}" class="next-link">Continue reading →</a>
+  </footer>
+  {% endif %}
+  {%- set relatedPosts = collections.essays | related(page.url, tags) %}
+  {%- if relatedPosts.length %}
+  <section class="related">
+    <h2 class="section-label">You might also enjoy</h2>
+    {%- set posts = relatedPosts %}
+    {% include "post-list.njk" %}
+  </section>
+  {%- endif %}
+</article>
