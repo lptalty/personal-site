@@ -38,7 +38,7 @@ Your soul is removed from the world. No longer can anything make you smile excep
 
 > 
 
-*The Noise is a luxury watch after a year's end bonus.  *
+*The Noise is a luxury watch after a year's end bonus.*
 
 This moment is perhaps the only time in your life when you will be able to defeat the Noise. Most were unknowingly devoured by the Noise long ago. They only vaguely recall a life that existed before the Noise: of tears of laughter, tears of anguish, tears of love, and tears of loss. When they were brave and full of light. ![](https://substackcdn.com/image/fetch/$s_!TKxL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d24c7b5-0ca4-4fa9-b40c-1c52facafd05_1024x679.heic)
 
