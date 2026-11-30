@@ -165,14 +165,12 @@ main {
   white-space: nowrap;
 }
 
-.topic-list,
-.essay-topics {
+.topic-list {
   font-size: 0.85rem;
   color: var(--color-text-muted);
 }
 
 .topic-list a,
-.essay-topics a,
 .essay-meta a {
   color: var(--color-text-muted);
   text-decoration: underline;
@@ -182,7 +180,6 @@ main {
 }
 
 .topic-list a:hover,
-.essay-topics a:hover,
 .essay-meta a:hover,
 .latest-title:hover,
 .keep-reading:hover {
