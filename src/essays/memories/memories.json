@@ -1,5 +1,4 @@
 {
   "layout": "essay.njk",
-  "tags": "essay",
-  "categoryUrl": "/essays/memories/"
+  "tags": ["essay", "memories"]
 }

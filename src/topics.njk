@@ -1,0 +1,15 @@
+---
+layout: base.njk
+pagination:
+  data: collections.topics
+  size: 1
+  alias: topic
+permalink: "/topics/{{ topic | slugify }}/"
+eleventyComputed:
+  title: "{{ topic }}"
+---
+<header class="page-header">
+  <h1>{{ topic }}</h1>
+</header>
+{%- set posts = collections.essays | withTopic(topic) | reverse %}
+{% include "post-list.njk" %}
