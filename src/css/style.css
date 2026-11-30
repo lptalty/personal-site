@@ -172,7 +172,8 @@ main {
 }
 
 .topic-list a,
-.essay-topics a {
+.essay-topics a,
+.essay-meta a {
   color: var(--color-text-muted);
   text-decoration: underline;
   text-decoration-color: rgba(136, 136, 136, 0.4);
@@ -182,6 +183,7 @@ main {
 
 .topic-list a:hover,
 .essay-topics a:hover,
+.essay-meta a:hover,
 .latest-title:hover,
 .keep-reading:hover {
   color: var(--color-accent);

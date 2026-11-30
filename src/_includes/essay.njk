@@ -8,12 +8,8 @@ layout: base.njk
     <p class="essay-meta">
       {%- if date %}<time datetime="{{ date | dateFormat('iso') }}">{{ date | dateFormat("long") }}</time> · {% endif -%}
       {{ content | readingTime }} minute read
+      {%- for t in postTopics %} · <a href="/topics/{{ t | slugify }}/">{{ t }}</a>{% endfor -%}
     </p>
-    {%- if postTopics.length %}
-    <p class="essay-topics">
-      {%- for t in postTopics %}<a href="/topics/{{ t | slugify }}/">{{ t }}</a>{% if not loop.last %}, {% endif %}{% endfor -%}
-    </p>
-    {%- endif %}
   </header>
   <div class="essay-content">
     {{ content | safe }}
