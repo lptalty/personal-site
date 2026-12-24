@@ -23,23 +23,23 @@ I realized for all of these goals I had misguided motivations. For Hsichess, I w
 
 At my start-up, my motivation was chasing an IPO or acquisition. 
 
-I went to a yoga class with my partner and her mother that is primarily frequented by older, retired people. During the session, I reflected that most of classmates did not need to chase anything. The exercises we did focused around breathing and gentle movements. Perhaps many of them still are chasing something but if that is true it isn't because they have to. 
+I went to a yoga class with my partner and her mother that is primarily frequented by older, retired people. During the session, I reflected that most of my classmates did not need to chase anything. The exercises we did focused around breathing and gentle movements. Perhaps many of them still are chasing something but if that is true it isn't because they have to. 
 
-In the Brother's Karamazov there is a chapter where Father Zosima says that all animals orient themselves toward God. They don't have goals in the way that humans do. Instead, their actions naturally praise the Lord, which, in other words, means praising existence itself. 
+In The Brothers Karamazov there is a chapter where Father Zosima says that all animals orient themselves toward God. They don't have goals in the way that humans do. Instead, their actions naturally praise the Lord, which, in other words, means praising existence itself. 
 
 I think that orienting myself towards God means observing the miracles and divinity eternally swirling all around me. If only I could open my eyes at the beauty of my life then I would be enlightened. 
 
 Thus in 2027, the projects that I care about--work, hsichess, nora, running, lifting, reading, writing, meditating--likely will not change; however, my relationship with them does need to. 
 
-Something I did out of pure fun this year was creating a virtual claude extension farm at work that turned my agents into farm animals that I could message. I have a farmer that walks around and I coordinate with the animals directly. There are also other buildings that contain information that is useful to me but it's all contained within this world that I created. I can go to a library and read documentation or walk the fields to review Linear issues. I might write more about that project later but the point is I made it for fun. I wanted to make interacting with agents feel more human and overtime the idea grew and grew. I simply asked myself, "What if I add this?" and then proceeded to add it. I kept an addition if it felt right and removed it if it did not. My farm now has a market, barn, fields, bookstore, church, temple, fishing pond, and a graveyard where I pay respects to loved ones who passed away during my life. 
+Something I did out of pure fun this year was creating a virtual claude extension farm at work that turned my agents into farm animals that I could message. I have a farmer that walks around and I coordinate with the animals directly. There are also other buildings that contain information that is useful to me but it's all contained within this world that I created. I can go to a library and read documentation or walk the fields to review Linear issues. I might write more about that project later but the point is I made it for fun. I wanted to make interacting with agents feel more human and over time the idea grew and grew. I simply asked myself, "What if I add this?" and then proceeded to add it. I kept an addition if it felt right and removed it if it did not. My farm now has a market, barn, fields, bookstore, church, temple, fishing pond, and a graveyard where I pay respects to loved ones who passed away during my life. 
 
 I am trying to add this "what if" mentality to all that I do because asking "what if" is the beginning of play which is the beginning of all knowledge. Through play, I free myself from the chains of expectation. 
 
-For example, at work I've embraced finding joy in making the product as good as possible. I spend much less time worrying about the odds of us being acquired and instead fully focus on finding creative solutions to my companies challenges. It's fun to do my best. As a result, I consistently find myself working much longer than I would in the past because I genuinely enjoy what I'm doing. I'm always thinking, "what if I try this technique" or "what if I share this with the rest of the team" and suddenly ideas spring up and I want to try new things and the day goes by. 
+For example, at work I've embraced finding joy in making the product as good as possible. I spend much less time worrying about the odds of us being acquired and instead fully focus on finding creative solutions to my company's challenges. It's fun to do my best. As a result, I consistently find myself working much longer than I would in the past because I genuinely enjoy what I'm doing. I'm always thinking, "what if I try this technique" or "what if I share this with the rest of the team" and suddenly ideas spring up and I want to try new things and the day goes by. 
 
-I similarly wish to bring this mindset to everything I spend my personal time on. If I ask myself "what if" regarding hsichess and Nora, I'm certain that I'll make a better chess learning website and write a better a book in the process. If I write Substack for fun then I will write many more articles without risk of burning out. 
+I similarly wish to bring this mindset to everything I spend my personal time on. If I ask myself "what if" regarding hsichess and Nora, I'm certain that I'll make a better chess learning website and write a better book in the process. If I write Substack for fun then I will write many more articles without risk of burning out. 
 
-Regardless of the how successful anything I do turns out, I'll never regret enjoying the process.
+Regardless of how successful anything I do turns out, I'll never regret enjoying the process.
 
 ---
 
